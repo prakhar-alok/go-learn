@@ -1,10 +1,8 @@
 package main
 
-import ( "fmt"
-		"unicode/utf8" )
+import "fmt"
 
 func main() {
-	s := make([]byte, 2, 4)
-
-	fmt.Println(s)
+	var card string = "Ace of spades"
+    fmt.Println(card)
 }
